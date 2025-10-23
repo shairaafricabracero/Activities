@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Page</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #fddde6, #e6ccff);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+      }
+
+      .flex-container {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        background-color: white;
+        padding: 30px 40px;
+        border-radius: 20px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        width: 100%;
+        max-width: 400px;
+        text-align: center;
+      }
+
+      h2 {
+        margin-bottom: 10px;
+        color: #b26ddb;
+      }
+
+      input {
+        padding: 15px;
+        border: 1px solid #e0b3ff;
+        border-radius: 10px;
+        outline: none;
+        font-size: 16px;
+      }
+
+      input:focus {
+        border-color: #d38eff;
+        box-shadow: 0 0 5px rgba(211, 142, 255, 0.5);
+      }
+
+      button {
+        padding: 15px;
+        background: linear-gradient(135deg, #f6b3e0, #cfa8ff);
+        border: none;
+        border-radius: 10px;
+        color: white;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: transform 0.2s, box-shadow 0.2s;
+      }
+
+      button:hover {
+        transform: scale(1.03);
+        box-shadow: 0 4px 10px rgba(207, 168, 255, 0.5);
+      }
+
+      button:active {
+        background-color: #b26ddb;
+
+      }
+
+      @media (max-width: 500px) {
+        .flex-container {
+          padding: 25px;
+          width: 90%;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="flex-container">
+        <h2>Welcome Back💕</h2>
+        <input type="text" placeholder="Username" />
+        <input type="password" placeholder="Password" />
+        <button>Login</button>
+      </div>
+    </div>
+  </body>
+</html>
